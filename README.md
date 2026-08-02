@@ -2,7 +2,7 @@
  Final-year Computer Science Engineering Student
 
 
- Software Developer | Frontend Enthusiast
+ Software Developer | Aspiring Frontend Developer 
 
  Building real-world web applications and AI-powered solutions.
 
