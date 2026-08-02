@@ -17,8 +17,3 @@ JavaScript • React
 
   VidyaSetu
 
-**Let's Connect**
-
-LinkedIn: https://www.linkedin.com/in/akanksh-r-680897257
-
-Email: akankshr@gmail.com
