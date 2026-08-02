@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Akanksh R 
+ Final-year Computer Science Engineering Student
 
-<!--
-**akankshr3000/akankshr3000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+ Software Developer | Frontend Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Building real-world web applications and AI-powered solutions.
+
+## Tech Stack
+HTML • CSS • Python • SQL • FastAPI • Flask • Git
+
+## Currently Learning
+JavaScript • React
+
+## Featured Projects
+  GoCampus
+
+  VidyaSetu
+
+**Let's Connect**
+
+LinkedIn: https://www.linkedin.com/in/akanksh-r-680897257
+
+Email: akankshr@gmail.com
