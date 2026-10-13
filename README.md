@@ -10,7 +10,7 @@
 HTML • CSS • Python • SQL • FastAPI • Flask • Git
 
 ## Currently Learning
-JavaScript • React
+DSA
 
 ## Featured Projects
   GoCampus
